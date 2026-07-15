@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Básica</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+
+    <div class="calculadora">
+        
+        <h3>Calculadora</h3>
+        
+        <input type="number" id="num1" placeholder="Número 1">
+        <input type="number" id="num2" placeholder="Número 2">
+        
+        <br><br>
+
+        <button onclick="calcular('+')">Sumar</button>
+        <button onclick="calcular('-')">Restar</button>
+        <button onclick="calcular('*')">Multiplicar</button>
+        <button onclick="calcular('/')">Dividir</button>
+        <button onclick="calcular('^')">Potencia</button>
+        <button onclick="calcular('sqrt')">Raíz</button>
+
+        <p id="resultado">Resultado: 0</p>
+        
+    </div> <script src="script.js"></script>
+</body>
+</html>
